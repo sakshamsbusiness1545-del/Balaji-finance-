@@ -1,0 +1,364 @@
+# Simple workflow for<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balaji Finance - Your Partner in Financial Growth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9FAFB;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-zinc-900 text-white p-6 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex flex-col items-center">
+            <!-- New professional logo with a growth icon -->
+            <div class="flex items-center space-x-3 mb-2">
+                <!-- Upward-trending graph icon -->
+                <svg class="w-12 h-12 text-amber-300" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M2 17L8 11L13 16L18 11L22 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M18 11H22V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <div class="flex flex-col text-white">
+                    <span class="text-4xl md:text-5xl font-extrabold tracking-tight text-amber-300">BALAJI</span>
+                    <span class="text-lg font-light tracking-widest text-gray-400">FINANCE</span>
+                </div>
+            </div>
+            
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex space-x-6 font-semibold mt-8">
+                <a href="#home" class="hover:text-amber-300 transition-colors">Home</a>
+                <a href="#about" class="hover:text-amber-300 transition-colors">About Us</a>
+                <a href="#services" class="hover:text-amber-300 transition-colors">Services</a>
+                <a href="#partners" class="hover:text-amber-300 transition-colors">Partners</a>
+                <a href="#contact" class="hover:text-amber-300 transition-colors">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden absolute top-6 right-6 text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 right-0 bg-zinc-800 shadow-md">
+            <nav class="flex flex-col p-4 space-y-2 font-semibold text-center">
+                <a href="#home" class="block p-2 rounded hover:bg-zinc-700 transition-colors">Home</a>
+                <a href="#about" class="block p-2 rounded hover:bg-zinc-700 transition-colors">About Us</a>
+                <a href="#services" class="block p-2 rounded hover:bg-zinc-700 transition-colors">Services</a>
+                <a href="#partners" class="block p-2 rounded hover:bg-zinc-700 transition-colors">Partners</a>
+                <a href="#contact" class="block p-2 rounded hover:bg-zinc-700 transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="bg-zinc-800 text-white py-20 px-4 text-center rounded-b-3xl shadow-lg">
+            <div class="container mx-auto">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Your Trusted Partner in Financial Growth</h1>
+                <p class="text-lg md:text-xl font-light mb-8 max-w-2xl mx-auto">
+                    Balaji Finance, led by owner Mahendra Shrivastava, is a private DSA dedicated to helping you achieve your dreams with personalized loan solutions.
+                </p>
+                <a href="#contact" class="inline-block bg-amber-400 text-zinc-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-amber-500 transition-transform transform hover:scale-105">
+                    Get a Free Consultation
+                </a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-16 px-4">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-zinc-900">About Us</h2>
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+                    <p class="text-lg leading-relaxed mb-4">
+                        Founded and led by **Mahendra Shrivastava**, Balaji Finance is a private Direct Selling Agent (DSA) committed to providing swift and reliable financial assistance. We believe that everyone deserves the opportunity to achieve their financial goals, whether it's buying a new home, expanding a business, or managing personal expenses.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        Our approach is built on a foundation of trust, transparency, and personal attention. We work diligently to understand your unique needs and connect you with the best loan products from our network of reputable financial institutions. At Balaji Finance, your financial well-being is our top priority.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="bg-gray-100 py-16 px-4">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-10 text-zinc-900">Our Loan Services</h2>
+                <p class="text-lg mb-12">We specialize in a wide range of loan products to meet your diverse needs, except for bike loans. Our services include:</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Loan Service Card 1: Home Loan -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-zinc-800 mb-2">Home Loans</h3>
+                        <p class="text-gray-600">Secure your dream home with our competitive and flexible home loan options. We help you navigate the entire process with ease.</p>
+                    </div>
+
+                    <!-- Loan Service Card 2: Personal Loan -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-zinc-800 mb-2">Personal Loans</h3>
+                        <p class="text-gray-600">Get quick funds for any personal requirement, from weddings to medical emergencies, with minimal documentation.</p>
+                    </div>
+
+                    <!-- Loan Service Card 3: Business Loan -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-zinc-800 mb-2">Business Loans</h3>
+                        <p class="text-gray-600">Fuel the growth of your business with our tailored business loan solutions and flexible repayment plans.</p>
+                    </div>
+
+                    <!-- Loan Service Card 4: Car Loan -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-zinc-800 mb-2">Car Loans</h3>
+                        <p class="text-gray-600">Drive home your new car with our hassle-free car loan services. We offer great interest rates and quick approvals.</p>
+                    </div>
+
+                    <!-- Loan Service Card 5: Loan Against Property -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100 transition-transform transform hover:scale-105">
+                        <h3 class="text-xl font-bold text-zinc-800 mb-2">Loan Against Property</h3>
+                        <p class="text-gray-600">Leverage the value of your property to secure a high-value loan for any major financial need.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Bank Partners Section -->
+        <section id="partners" class="bg-white py-16 px-4">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-10 text-zinc-900">Our Bank Partners</h2>
+                <p class="text-lg mb-12">We are proud to be associated with leading financial institutions in India, ensuring you get the best loan products and interest rates.</p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 items-center justify-center">
+                    <!-- Partner Logo 1: HDFC Bank -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=HDFC+Bank" alt="HDFC Bank Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">HDFC Bank</span>
+                    </div>
+
+                    <!-- Partner Logo 2: ICICI Bank -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=ICICI+Bank" alt="ICICI Bank Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">ICICI Bank</span>
+                    </div>
+
+                    <!-- Partner Logo 3: State Bank of India -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=State+Bank+of+India" alt="State Bank of India Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">State Bank of India</span>
+                    </div>
+
+                    <!-- Partner Logo 4: Axis Bank -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=Axis+Bank" alt="Axis Bank Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">Axis Bank</span>
+                    </div>
+                    
+                    <!-- Partner Logo 5: Punjab National Bank -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=Punjab+National+Bank" alt="Punjab National Bank Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">Punjab National Bank</span>
+                    </div>
+
+                    <!-- Partner Logo 6: Kotak Mahindra Bank -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=Kotak+Mahindra+Bank" alt="Kotak Mahindra Bank Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">Kotak Mahindra Bank</span>
+                    </div>
+
+                    <!-- Partner Logo 7: Canara Bank -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=Canara+Bank" alt="Canara Bank Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">Canara Bank</span>
+                    </div>
+
+                    <!-- Partner Logo 8: Bank of Baroda -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=Bank+of+Baroda" alt="Bank of Baroda Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">Bank of Baroda</span>
+                    </div>
+
+                    <!-- Partner Logo 9: Bajaj Finserv -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=Bajaj+Finserv" alt="Bajaj Finserv Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">Bajaj Finserv</span>
+                    </div>
+
+                    <!-- Partner Logo 10: LIC Housing Finance -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://placehold.co/150x50/F0F0F0/000000?text=LIC+Housing+Finance" alt="LIC Housing Finance Logo" class="h-12 w-auto mb-2 opacity-80">
+                        <span class="text-sm font-semibold text-gray-500">LIC Housing Finance</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="py-16 px-4">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-10 text-zinc-900">Get in Touch</h2>
+                <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-100 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
+                    <!-- Contact Details -->
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-bold text-zinc-800">Contact Information</h3>
+                        
+                        <div class="flex items-start space-x-4">
+                            <!-- Address Icon -->
+                            <div class="text-amber-500 flex-shrink-0 mt-1">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-zinc-900">Office Address</h4>
+                                <p class="text-gray-600">Nagar Palika Complex, near Old Bus Stand, Rajgarh Dhar, Madhya Pradesh</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Nagar+Palika+Complex+near+Old+Bus+Stand+Rajgarh+Dhar" target="_blank" class="text-blue-600 hover:underline text-sm mt-1 inline-block">View on Google Maps</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <!-- Email Icon -->
+                            <div class="text-amber-500 flex-shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-zinc-900">Email</h4>
+                                <a href="mailto:balajifinance168@gmail.com" class="text-blue-600 hover:underline">balajifinance168@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <!-- Phone Icon -->
+                            <div class="text-amber-500 flex-shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.5a2 2 0 012 2.5a12.5 12.5 0 003.5 3.5a2 2 0 012.5 2H19a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-3l-1-1v-1a2 2 0 00-2-2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-zinc-900">Mobile Numbers</h4>
+                                <a href="tel:8770255105" class="text-blue-600 hover:underline block">8770255105</a>
+                                <a href="tel:9826180168" class="text-blue-600 hover:underline block">9826180168</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-inner border border-gray-200">
+                        <h3 class="text-2xl font-bold text-center mb-4 text-zinc-900">Send us a message</h3>
+                        <p class="text-center text-gray-500 mb-6 text-sm">We are ready to help. Fill out the form and we will contact you shortly.</p>
+                        <form id="contact-form" class="space-y-4">
+                            <input type="text" id="name-input" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-400" required>
+                            <input type="tel" id="mobile-input" placeholder="Your Mobile Number" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-400" required>
+                            <textarea id="message-input" placeholder="Your Message" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-400" required></textarea>
+                            <button type="submit" class="w-full bg-amber-400 text-zinc-900 font-bold py-3 rounded-lg shadow-lg hover:bg-amber-500 transition-colors">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-zinc-900 text-white py-8 px-4 text-center mt-10">
+        <div class="container mx-auto">
+            <p class="text-sm">Balaji Finance - Private DSA. All Rights Reserved.</p>
+            <p class="text-sm mt-2">© 2024 Mahendra Shrivastava</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Handle form submission and redirect to Gmail
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name-input').value;
+            const mobile = document.getElementById('mobile-input').value;
+            const message = document.getElementById('message-input').value;
+
+            const recipientEmail = "balajifinance168@gmail.com";
+            const subject = `New Message from Balaji Finance Website - ${name}`;
+            const body = `Name: ${name}%0A%0AContact Number: ${mobile}%0A%0AMessage: ${message}`;
+            
+            const mailtoLink = `mailto:${recipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            
+            window.open(mailtoLink, '_blank');
+        });
+    </script>
+</body>
+</html> deploying static content to GitHub Pages
+name: Deploy static content to Pages
+
+on:
+  # Runs on pushes targeting the default branch
+  push:
+    branches: ["main"]
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
+# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  # Single deploy job since we're just deploying
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # Upload entire repository
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
